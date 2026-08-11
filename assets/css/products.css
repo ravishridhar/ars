@@ -1,0 +1,31 @@
+.product-no {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  background: #d7df23;
+  color: #111;
+  border-radius: 999px;
+  padding: 0.35rem 0.55rem;
+}
+.consignment-item {
+  position: relative;
+  padding-left: 1.8rem;
+}
+.consignment-item:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #899000;
+  font-weight: 900;
+}
+.app-pill {
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  border: 1px solid #dfe1d8;
+  background: white;
+  transition: 0.2s;
+}
+.app-pill:hover {
+  border-color: #d7df23;
+  transform: translateY(-2px);
+}
