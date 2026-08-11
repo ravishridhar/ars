@@ -7,16 +7,31 @@
   padding: 0.35rem 0.55rem;
 }
 .consignment-item {
-  position: relative;
-  padding-left: 1.8rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  min-height: 94px;
+  font-weight: 650;
+  line-height: 1.45;
 }
-.consignment-item:before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  top: 0;
-  color: #899000;
-  font-weight: 900;
+.consignment-icon {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  margin-top: -0.15rem;
+  border-radius: 50%;
+  background: #edf19e;
+  color: #596000;
+}
+.consignment-icon svg {
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .app-pill {
   padding: 0.75rem 1rem;
